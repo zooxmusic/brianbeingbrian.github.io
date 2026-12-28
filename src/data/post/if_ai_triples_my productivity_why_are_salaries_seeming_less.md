@@ -1,7 +1,7 @@
 ---
 publishDate: 2026-12-27T00:00:00Z
 title: 'If AI Triples My Productivity, Why Are You Paying Me Less?'
-excerpt: 'Efficiency, effectiveness, productivity are up yet companies want to keep the any extra themselves.'
+excerpt: 'Efficiency, effectiveness, productivity are up yet companies want to keep the extra themselves.'
 image: '~/assets/images/anthropic-pay-performance.png'
 imageAlt: 'Anthropic Pay Performance Report'
 category: 'ai-pay-rate'
