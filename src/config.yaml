@@ -1,6 +1,6 @@
 site:
-  name: AstroWind
-  site: 'https://astrowind.vercel.app'
+  name: Brian Being Brian
+  site: 'https://brianbeingbrian.com'
   base: '/'
   trailingSlash: false
 
@@ -9,22 +9,21 @@ site:
 # Default SEO metadata
 metadata:
   title:
-    default: AstroWind
-    template: '%s — AstroWind'
-  description: "\U0001F680 Suitable for Startups, Small Business, Sass Websites, Professional Portfolios, Marketing Websites, Landing Pages & Blogs."
+    default: Brian Being Brian
+    template: '%s — Brian Being Brian'
+  description: "\U0001F680 Innovator, Limitless, Developer, Creator"
   robots:
     index: true
     follow: true
   openGraph:
-    site_name: AstroWind
+    site_name: Brian Being Brian
     images:
-      - url: '~/assets/images/default.png'
-        width: 1200
-        height: 628
+      - url: '~/assets/images/Brian_Being_Brian_White_Text_Logo.svg'
+        width: 500
     type: website
   twitter:
-    handle: '@arthelokyo'
-    site: '@arthelokyo'
+    handle: '@zooxmusic'
+    site: '@zooxmusic'
     cardType: summary_large_image
 
 i18n:
