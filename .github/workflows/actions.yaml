@@ -24,14 +24,14 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 26
-          cache: npm
+          node-version: 26.13.1
+          cache: npm ci
 
       - name: Install dependencies
-        run: yarn install --immutable
+        run: npm ci
 
       - name: Run checks
-        run: yarn run check
+        run: npm run check
 
   build:
     name: Build
@@ -45,11 +45,11 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
-          node-version: 26
+          node-version: 26.13.1
           cache: npm
 
       - name: Install dependencies
-        run: yarn install --immutable
+        run: npm ci
 
       - name: Build application
-        run: yarn run build
+        run: npm run build
