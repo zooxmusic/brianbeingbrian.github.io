@@ -4,7 +4,7 @@
   "description": "An everything about Brian site where he tries to teach you what he likes to know",
   "type": "module",
   "engines": {
-    "node": ">=26"
+    "node": ">=24"
   },
   "scripts": {
     "dev": "astro dev",

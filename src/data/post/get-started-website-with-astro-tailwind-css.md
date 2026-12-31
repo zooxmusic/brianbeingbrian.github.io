@@ -22,7 +22,7 @@ AstroWind is a free, open-source template for [Astro](https://astro.build/) and 
 
 ## What you need to run Astro
 
-- **Node.js 22.** The `engines` field in `package.json` states the exact minimum; `.nvmrc` pins the major version, so `nvm use` gives you a compatible release.
+- **Node.js 24.** The `engines` field in `package.json` states the exact minimum; `.nvmrc` pins the major version, so `nvm use` gives you a compatible release.
 - A terminal and an editor. Visual Studio Code with the Astro extension gives you highlighting and completion inside `.astro` files.
 - A GitHub account if you want the one-click deploys at the end.
 
