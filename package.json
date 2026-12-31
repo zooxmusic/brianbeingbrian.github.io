@@ -1,10 +1,10 @@
 {
   "name": "brianbeingbrian.github.io",
   "version": "1.0.0-beta.66",
-  "description": "AstroWind: A free template using Astro 7 and Tailwind CSS v4. Astro starter theme.",
+  "description": "An everything about Brian site where he tries to teach you what he likes to know",
   "type": "module",
   "engines": {
-    "node": ">=22.22.3"
+    "node": ">=26"
   },
   "scripts": {
     "dev": "astro dev",
