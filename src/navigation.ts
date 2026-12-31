@@ -3,10 +3,10 @@ import { getPermalink, getBlogPermalink, getAsset } from './utils/permalinks';
 export const headerData = {
   links: [
     {
-      text: 'Homes',
+      text: 'Videos',
       links: [
         {
-          text: 'SaaS',
+          text: 'Not Yet Fuckface',
           href: getPermalink('/homes/saas'),
         },
         {
@@ -24,10 +24,10 @@ export const headerData = {
       ],
     },
     {
-      text: 'Pages',
+      text: 'Tutorials',
       links: [
         {
-          text: 'Features (Anchor Link)',
+          text: 'Same Here Fucktard',
           href: getPermalink('/#features'),
         },
         {
@@ -57,10 +57,10 @@ export const headerData = {
       ],
     },
     {
-      text: 'Landing',
+      text: "Eat Your Wife's Pussy",
       links: [
         {
-          text: 'Lead Generation',
+          text: 'Right Here Motherfucker',
           href: getPermalink('/landing/lead-generation'),
         },
         {
@@ -89,7 +89,7 @@ export const headerData = {
       text: 'Blog',
       links: [
         {
-          text: 'Blog List',
+          text: 'Yeah, this too',
           href: getBlogPermalink(),
         },
         {
@@ -111,7 +111,6 @@ export const headerData = {
       ],
     },
   ],
-  actions: [{ text: 'Download', href: 'https://github.com/arthelokyo/astrowind', target: '_blank' }],
 };
 
 export const footerData = {

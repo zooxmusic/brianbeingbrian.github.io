@@ -12,13 +12,13 @@ tags:
 author: 'Brian Szucs'
 ---
 
-*The increasingly strange economics of being a senior software engineer.*
+_The increasingly strange economics of being a senior software engineer._
 
 **By Brian Szucs**
 
 March 28th, 1998, I began my software development career making $33 an hour.
 
-- Three months later, I accepted a position with another company making $80,000 a year. 
+- Three months later, I accepted a position with another company making $80,000 a year.
 - Three months after that, my original employer hired me back at that same salary and subsequently gave me 15% raises every six months for the next two years.
 
 > By 2010, I was making $165,000 a year.
@@ -37,7 +37,7 @@ Duration: 1 Year
 Travel Type: On-site (no expenses)
 
 Start: ASAP
- 
+
 
 Job Requirements:
 
@@ -45,16 +45,16 @@ Required skills:
 
 - AWS Expertise (SME Level)
 
-- Senior Java Backend Development (springboot, 
+- Senior Java Backend Development (springboot,
   Hibernate/JPA and microservices)
 
 - Full Stack Development (react, Angular, Vue)
 
-- CI/CD and DevOps Practices ( Docker, Jenkins/GitLab CI, 
+- CI/CD and DevOps Practices ( Docker, Jenkins/GitLab CI,
   Maven/Gradle, and Git, automation)
 
-- Software Architecture & Design Principles 
-(design patterns, TDD, performance optimization, 
+- Software Architecture & Design Principles
+(design patterns, TDD, performance optimization,
 security best practices, and microservices architecture)
 ```
 
@@ -66,9 +66,9 @@ Apparently, I've had one hell of a career.
 
 ---
 
-### 💰 Twenty-eight years of experience and a $7 raise? 
+### 💰 Twenty-eight years of experience and a $7 raise?
 
-  > Sorry I will never devalue myself that much. I know what I am worth, I know what I bring to the table and you better bring something equivalent because lets face it, we are trading my skills and hours for your dollars. That is it. 
+> Sorry I will never devalue myself that much. I know what I am worth, I know what I bring to the table and you better bring something equivalent because lets face it, we are trading my skills and hours for your dollars. That is it.
 
 Let's remove experience, education, professional development and technological advancement from the equation for a moment.
 
@@ -76,12 +76,12 @@ Let's just talk about inflation.
 
 According to the Bureau of Labor Statistics' Consumer Price Index, my 2010 salary of **$165,000** would require approximately **$246,000** in January 2026 to maintain the same purchasing power. [www.bls.gov](https://www.bls.gov/news.release/archives/cpi_01142011.pdf#page=21)
 
-| Compensation | Annual equivalent |
-| --- | ---: |
-| My starting rate in 1998 | $68,640 |
-| My salary in 2010 | $165,000 |
-| My inflation-adjusted 2010 salary | **$246,000** |
-| Recent $40/hour opportunity | $83,200 |
+| Compensation                      | Annual equivalent |
+| --------------------------------- | ----------------: |
+| My starting rate in 1998          |           $68,640 |
+| My salary in 2010                 |          $165,000 |
+| My inflation-adjusted 2010 salary |      **$246,000** |
+| Recent $40/hour opportunity       |           $83,200 |
 
 That assumes I haven't increased my professional value by a single penny in sixteen years.
 
@@ -174,6 +174,7 @@ One of the more interesting things I've discovered while working with artificial
 > I can also recognize when AI has produced a better solution than the one I originally had in mind.
 
 #### **That last one is particularly important.**
+
 ---
 
 💡 **Using AI effectively requires enough knowledge to challenge it and enough humility to recognize when it's right.**
@@ -194,13 +195,15 @@ For the sake of argument, let's give the most optimistic AI evangelists exactly 
 
 #### Let's also round my inflation-adjusted salary to $250,000.
 
-| Scenario | Annual salary expenditure |
-| --- | ---: |
-| Three senior engineers | $750,000 |
-| One AI-enabled senior engineer | $250,000 |
-| One AI-enabled senior engineer with a substantial raise | $400,000 |
-| One engineer at $40/hour | $83,200 |
+| Scenario                                                | Annual salary expenditure |
+| ------------------------------------------------------- | ------------------------: |
+| Three senior engineers                                  |                  $750,000 |
+| One AI-enabled senior engineer                          |                  $250,000 |
+| One AI-enabled senior engineer with a substantial raise |                  $400,000 |
+| One engineer at $40/hour                                |                   $83,200 |
+
 ---
+
 Under this hypothetical scenario, you could increase my compensation to $400,000 a year and still reduce your annual salary expenditure by $350,000 before accounting for AI expenses and other employment costs.
 
 > Hell, give me $500,000.
@@ -233,7 +236,7 @@ I also understand why a talented software engineer living in another country wou
 
 Replace one developer with another. Find a less expensive geographical location. Introduce another layer of contracting. Now introduce artificial intelligence.
 
->At some point, I have to wonder whether we're attempting to optimize the cost of development without adequately considering the cost of getting development wrong.
+> At some point, I have to wonder whether we're attempting to optimize the cost of development without adequately considering the cost of getting development wrong.
 
 🧾 Those expenses tend to show up in entirely different places on a balance sheet.
 
@@ -245,7 +248,7 @@ Replace one developer with another. Find a less expensive geographical location.
 
 Customers are being charged twice.
 
->The database is under considerable load, messages are accumulating in a queue, and nobody is entirely certain whether rolling back the application will make the situation better or worse.
+> The database is under considerable load, messages are accumulating in a queue, and nobody is entirely certain whether rolling back the application will make the situation better or worse.
 
 **Who are you calling?**
 

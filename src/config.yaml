@@ -1,7 +1,7 @@
 site:
-  name: Brian Being Brian
+  name: 'Brian Being Brian'
   site: 'https://brianbeingbrian.com'
-  base: '/'
+  base: ''
   trailingSlash: false
 
   googleSiteVerificationId: orcPxI47GSa-cRvY11tUe6iGg2IO_RPvnA1q95iEM3M
@@ -9,16 +9,16 @@ site:
 # Default SEO metadata
 metadata:
   title:
-    default: Brian Being Brian
+    default: 'Brian Being Brian'
     template: '%s — Brian Being Brian'
   description: "\U0001F680 Innovator, Limitless, Developer, Creator"
   robots:
     index: true
     follow: true
   openGraph:
-    site_name: Brian Being Brian
+    site_name: 'Brian Being Brian'
     images:
-      - url: '~/assets/images/Brian_Being_Brian_White_Text_Logo.svg'
+      - url: '~/assets/images/Logo_for_dark.svg'
         width: 500
     type: website
   twitter:
@@ -68,4 +68,4 @@ analytics:
       id: null # or "G-XXXXXXXXXX"
 
 ui:
-  theme: 'system' # Values: "system" | "light" | "dark" | "light:only" | "dark:only"
+  theme: 'dark:only' # Values: "system" | "light" | "dark" | "light:only" | "dark:only"
