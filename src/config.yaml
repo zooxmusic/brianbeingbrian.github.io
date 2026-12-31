@@ -18,7 +18,7 @@ metadata:
   openGraph:
     site_name: 'Brian Being Brian'
     images:
-      - url: '~/assets/images/Logo_for_dark.svg'
+      - url: '~/assets/images/logo.png'
         width: 500
     type: website
   twitter:

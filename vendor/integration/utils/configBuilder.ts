@@ -82,7 +82,7 @@ export interface UIConfig {
   theme: string;
 }
 
-const DEFAULT_SITE_NAME = 'Website';
+const DEFAULT_SITE_NAME = 'Brian Being Brian';
 
 const getSite = (config: Config) => {
   const _default = {
@@ -131,9 +131,9 @@ const getI18N = (config: Config) => {
 
 const getAppBlog = (config: Config) => {
   const _default = {
-    isEnabled: false,
+    isEnabled: true,
     postsPerPage: 6,
-    isRelatedPostsEnabled: false,
+    isRelatedPostsEnabled: true,
     relatedPostsCount: 4,
     post: {
       isEnabled: true,
@@ -174,7 +174,7 @@ const getAppBlog = (config: Config) => {
 
 const getUI = (config: Config) => {
   const _default = {
-    theme: 'system',
+    theme: 'dark:only',
   };
 
   return merge({}, _default, config?.ui ?? {});
