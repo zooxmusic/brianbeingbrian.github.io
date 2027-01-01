@@ -90,7 +90,7 @@ export default defineConfig({
       Image: true,
       JavaScript: true,
       SVG: true,
-      Logger: 1,
+      Logger: 2,
     }),
 
     astrowind({
