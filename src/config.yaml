@@ -1,9 +1,9 @@
 site:
   name: 'Brian Being Brian'
   site: 'https://brianbeingbrian.com'
-  base: ''
+  base: '/'
   trailingSlash: false
-
+  logo: ~/assets/images/logo.png
   googleSiteVerificationId: orcPxI47GSa-cRvY11tUe6iGg2IO_RPvnA1q95iEM3M
 
 # Default SEO metadata
